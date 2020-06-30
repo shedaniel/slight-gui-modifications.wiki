@@ -50,6 +50,8 @@ mainMenu {
         align = "left"
         // Color of the text, default is 0xFFFFFF
         color = 0xFFFFFF
+        // Whether the label has a shadow, default is false
+        shadow = true
         // Mouse Hovered Color of the text, default is 0xFFFFFF
         hoveredColor = 0xFFFFFF
         // Mouse Click Function, default is nothing, here's a list of options
