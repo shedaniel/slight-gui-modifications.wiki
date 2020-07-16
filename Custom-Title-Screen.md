@@ -38,6 +38,9 @@ mainMenu {
     // Clear all buttons already on screen
     // clearAllButtons()
 
+    // Clear all labels already on screen
+    // clearAllLabels()
+
     label {
         position {
             x = 2
@@ -75,6 +78,12 @@ mainMenu {
         }
         width = 200
         height = 20
+
+        // Optional: custom textures
+        texture = file("config/slightguimodifications/epic_button.png") // Remember to use forward slash to support unix!
+        texture = resource("slightguimodifications:epic_button.png") // Here to use a resource location / identifier
+        hoveredTexture = file("config/slightguimodifications/epic_button_hovered.png") // Remember to use forward slash to support unix!
+        hoveredTexture = resource("slightguimodifications:epic_button_hovered.png") // Here to use a resource location / identifier
 
         // You can create a text with "literal" or "translatable" if you want to translate with Resource Packs
         text = literal("Random Button")
